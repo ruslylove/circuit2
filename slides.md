@@ -16,7 +16,7 @@ favicon: "favicon.png"
 
 ## Part III (Ch. 16 & 18): Frequency Response and Fourier Analysis
 
-Assistant Prof. Dr. Ruslee Sutthaweekul
+Assistant Prof. Ruslee Sutthaweekul, PhD
 
 <div class="abs-br m-6 flex gap-2">
   <button @click="$slidev.nav.openInEditor()" title="Open in Editor" class="slidev-icon-btn">
@@ -46,7 +46,7 @@ transition: fade-out
 - **Lecturers**:
   - Part 1: Assist. Prof. Dr. Pisit Vanichchanunt
   - Part 2: Dr. Bancha Janthong
-  - Part 3: Assist. Prof. Dr. Ruslee Sutthaweekul
+  - Part 3: Assist. Prof. Ruslee Sutthaweekul, PhD
 
 ---
 
